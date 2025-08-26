@@ -1,0 +1,31 @@
+*{
+  font-family: "PT Sans Narrow", sans-serif;
+}
+
+img {
+    border-radius: 90px;
+  }
+  
+  h2{
+    font-size: 18px;
+  }
+  
+  body{
+    background-color: darkolivegreen;
+    color: white;
+    text-align: center;
+  }
+  
+  a{
+    background-color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    display: block;
+    text-align: center;
+    margin: 10px;
+    color: darkolivegreen;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
